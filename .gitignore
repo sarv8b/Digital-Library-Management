@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Flask / SQLite
+instance/
+src/backend/db_directory/
+*.sqlite3
+*.db
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.*
+celerybeat.pid
+
+# Redis
+dump.rdb
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Distribution / build
+dist/
+dist-ssr/
+build/
+*.egg-info/
+.eggs/
+
+# Node.js
+node_modules/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.sw?

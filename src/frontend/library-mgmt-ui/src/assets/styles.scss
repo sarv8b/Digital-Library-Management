@@ -1,0 +1,13 @@
+// Example of custom.scss
+// @import "../../node_modules/bootstrap/scss/bootstrap.scss";
+$primary-color: #afef19f3; // Define your custom primary color
+
+// Override Bootstrap variables
+
+$primary: $primary-color;
+// Define other Bootstrap colors if needed
+
+// Import Bootstrap styles
+@import '../../node_modules/bootstrap/scss/bootstrap.scss';
+
+// Add your custom styles here to override Bootstrap's default styles
