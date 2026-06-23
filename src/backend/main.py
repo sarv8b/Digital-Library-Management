@@ -1,4 +1,7 @@
 import os
+from dotenv import load_dotenv
+load_dotenv()
+
 from application.worker import celery_init_app
 from celery.schedules import crontab
 from application.tasks import daily_reminder
